@@ -72,6 +72,25 @@ export default function Contact() {
           <p className="text-sm tracking-[0.25em] text-white/20">
             © 2026 Zhi Yu. Crafted with restraint.
           </p>
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs tracking-[0.15em] text-white/25">
+            <a
+              href="https://beian.miit.gov.cn/"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              className="transition-colors duration-300 hover:text-white/60"
+            >
+              苏ICP备2024112104号-5
+            </a>
+            <span className="hidden h-3 w-px bg-white/10 sm:block" />
+            <a
+              href="https://beian.mps.gov.cn/#/query/webSearch?code=32020602003572"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="transition-colors duration-300 hover:text-white/60"
+            >
+              苏公网安备32020602003767号
+            </a>
+          </div>
         </div>
       </div>
     </section>
