@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -9,7 +9,7 @@ const html = readFileSync(join(root, 'index.html'), 'utf8')
 rmSync(publicDir, { recursive: true, force: true })
 mkdirSync(publicDir, { recursive: true })
 
-const entries = ['index.html', 'index.js', 'robots.txt', 'css', 'js', 'assets', 'img']
+const entries = ['index.html', 'index.js', 'robots.txt', 'css', 'js', 'assets', 'img'].filter((entry) => existsSync(join(root, entry)))
 for (const entry of entries) {
   cpSync(join(root, entry), join(publicDir, entry), { recursive: true })
 }
