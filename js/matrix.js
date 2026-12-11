@@ -5912,6 +5912,7 @@ function (e, t, n) {
                 s = e.length; a < s; a++) e[a].delayTotal = n
         },
         v.loadImage = function () {
+            return;
             if (!this.startedLoading) {
                 this.startedLoading = !0;
                 var e = this,
@@ -5977,7 +5978,7 @@ function (e, t, n) {
                 p = -.01 * (d - h) * m,
                 g = -.01 * (f - v) * m;
             this.imageContainer.style.transform = "translate(" + p + "px," + (l + 100 * g / o.height) + "vh) scale3d(1," + c + ",1)",
-                a = e[0].ratio;
+                a = this.ratio;
             var x = s.fit(a, 0, 1, 1.6, 1, u.easeOutCubic),
                 _ = s.fit(a, 0, 1, 20, 0, u.easeOutCubic);
             this.contextContainer.style.transform = "translate(" + (_ + 1.4 * p) + "px," + 100 * g / o.height * 1.4 + "vh) scale3d(" + x + ",1,1)"
